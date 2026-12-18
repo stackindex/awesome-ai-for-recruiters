@@ -61,6 +61,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 - [BrightHire](https://brighthire.com/) - Shows interview guides during live calls and drafts notes for the hiring team.
 - [Employ AI Interview Companion](https://www.employinc.com/ai-interview-companion) - Creates interview guides and summarizes conversations from interview transcripts.
+- [Infyva](https://infyva.ai/) - Runs a structured voice interview with each applicant and gives hiring teams per-skill scores linked to the recorded answers.
 - [Screenloop](https://www.screenloop.com/) - Drafts interview notes and fills in scorecards for interviewers to review.
 - [ShortlistIQ](https://www.shortlistiq.com/) - Conducts conversational screening interviews using questions about job-specific skills.
 - [TestGorilla](https://www.testgorilla.com/) - Combines AI screening interviews with role-specific skills tests.
